@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Conference</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ArtConference 2025</h1>
+            <p>Annual Art Gallery Conference &mdash; October 14&ndash;16, New York</p>
+    </header>
+    
+    <main>
+        <form action="/action_page.php" method="post">
+        <fieldset>
+            <legend>Event RSVP</legend>   
+            <label for="FirstName">FirstName:</label>
+                <input type="text" id="FirstName" name="FirstName">
+            <label for="LastName">LastName:</label>
+                <input type="text" id="LastName" name="LastName">
+            <label for="Email">Email:</label>
+                <input type="email" id="Email" name="Email">
+            <label for="Number Of Tickets">Number Of Tickets</label>
+                    <input type="number" id="Number Of Tickets" name="Number Of Tickets" min="18" max="60">
+        </fieldset>
+        <!-- Lunch Preference --> 
+      <fieldset>
+        <legend>Lunch Preference</legend>
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="lunch" value="standard"> Standard
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="lunch" value="vegetarian"> Vegetarian
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="lunch" value="keto"> Keto
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="lunch" value="gluten-free"> Gluten-free
+          </label>
+        </div>
+      </fieldset>
+      <!-- Workshop Sessions --> 
+      <fieldset>
+        <legend>Workshop Sessions</legend>
+        <p class="fieldset-hint">Select all that you plan to attend.</p>
+        <div class="checkbox-group">
+          <label class="checkbox-label">
+            <input type="checkbox" name="China Broken Glass" value="China Broken Glass"> China Broken Glass
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="Dog Painting" value="Dog Painting"> Dog Painting
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="Chess Board Art" value="Chess Board Art"> Chess Board Art 
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="Futuristic Art" value="Futuristic Art"> Futuristic Art
+          </label>
+        </div>
+      </fieldset>
+      <!-- Special Requests --> 
+      <div class="form-group full-width">
+        <label for="special-requests">Special Requests or Notes</label>
+        <textarea id="special-requests" name="special_requests" rows="4"
+          placeholder="Any dietary restrictions, accessibility needs, or other notes..."></textarea>
+      </div>
+ 
+      <button type="submit">Submit RSVP</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2025 NYC ArtConference</a></p>
+    </footer>
+</body>
+</html>
